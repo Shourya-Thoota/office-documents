@@ -2,7 +2,7 @@
 
 An agent skill for creating, editing, converting, and validating PDF, Word (.docx), and PowerPoint (.pptx) files — with reliable structure, typography, pagination, working TOCs, and slide storytelling. It owns file construction and the quality bar, so the content stays whatever the research or writing skill produced.
 
-**By [Vibhav Thoota](https://github.com/Shourya-Thoota) / [Pansophy LLC](https://github.com/Shourya-Thoota).**
+**By [Vibhav Thoota](https://github.com/Shourya-Thoota).**
 
 ## What it does
 
@@ -36,4 +36,4 @@ Works with any agent that supports the Agent Skills format (Claude Code, Perplex
 
 ## License
 
-[MIT](LICENSE) — Copyright (c) 2026 Pansophy LLC.
+[MIT](LICENSE).
